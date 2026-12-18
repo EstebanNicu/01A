@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Repeticiones</title>
+</head>
+<body>
+    <script>
+        let inicio = parseInt(prompt("Dime el primer número"));
+        let fin = parseInt(prompt("Dime el segundo número"));
+
+        if (inicio <= fin)
+        {
+            // Contamos hacia arriba
+            for (let i = inicio; i <= fin; i++)
+            {
+                alert(i);
+            }
+        }
+        else
+        {
+            // Contamos hacia abajo
+            for (let i = inicio; i >= fin; i--)
+            {
+                alert(i);
+            }
+        }
+    </script>
+</body>
+</html>
